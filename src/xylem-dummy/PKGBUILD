@@ -1,0 +1,20 @@
+pkgname=xylem-dummy
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Stupid test programme for Xylem"
+arch=('x86_64')
+license=('GPL-3.0-or-later')
+makedepends=('cmake')
+source=('CMakeLists.txt' 'xylem-dummy.cpp')
+sha256sums=('SKIP' 'SKIP')
+
+build()
+{
+	cmake -B build -S "$srcdir" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
+	cmake --build build
+}
+
+package()
+{
+	DESTDIR="$pkgdir" cmake --install build
+}

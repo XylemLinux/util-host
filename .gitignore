@@ -1,4 +1,8 @@
 *.tar.gz
+.vscode
 
 src/calamares/pkg
 src/calamares/src
+
+src/xylem-dummy/pkg
+src/xylem-dummy/src
