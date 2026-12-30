@@ -1,8 +1,12 @@
 *.tar.gz
 .vscode
 
+# theres gotta be a quicker way of doing this
 src/calamares/pkg
 src/calamares/src
+
+src/xylem-calamares-config/pkg
+src/xylem-calamares-config/src
 
 src/xylem-dummy/pkg
 src/xylem-dummy/src
