@@ -15,3 +15,7 @@ images:
   productLogo: "Logo.nobg.png"
   productIcon: "Logo.nobg.png"
   productWelcome: "Logo.nobg.png"
+
+# will be redone later
+slideshow: "/usr/share/calamares/branding/default/show.qml"
+slideshowAPI: 2
