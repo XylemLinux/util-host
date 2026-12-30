@@ -1,5 +1,5 @@
 pkgname=xylem-calamares-config
-pkgver=0.1.0
+pkgver=0.1.1
 pkgrel=1
 pkgdesc="Calamares configuration and branding for Xylem Linux"
 arch=('any')
