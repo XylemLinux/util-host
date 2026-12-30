@@ -10,4 +10,6 @@ package()
 {
 	install -dm755 "$pkgdir/etc"
 	cp -r "$startdir/etc/"* "$pkgdir/etc/"
+	cp -r "$startdir/usr/"* "$pkgdir/usr/"
+	chmod 750 "$pkgdir/etc/polkit-1/rules.d"
 }
