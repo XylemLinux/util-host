@@ -22,6 +22,6 @@ slideshowAPI: 2
 
 style:
   SidebarBackground: "#224223"
-  SidebarText: "FFFFFF"
-  SideBarBackgroundCurrent: "172E18"
-  SidebarTextCurrent: "FFFFFF"
+  SidebarText: "#FFFFFF"
+  SideBarBackgroundCurrent: "#172E18"
+  SidebarTextCurrent: "#FFFFFF"
