@@ -1,0 +1,9 @@
+// any wheel user can run calamares w no passwd
+
+polkit.addRule(function(action,subject)
+{
+	if (action.id == "io.calamares.calamares.pkexec.run" && subject.isInGroup("wheel"))
+	{
+		return  polkit.Result.YES;
+	}
+});
