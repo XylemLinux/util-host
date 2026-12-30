@@ -1,0 +1,13 @@
+pkgname=xylem-calamares-config
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Calamares configuration and branding for Xylem Linux"
+arch=('any')
+license=('GPL-3.0-or-later')
+depends=('calamares')
+
+package()
+{
+	install -dm755 "$pkgdir/etc"
+	cp -r "$startdir/etc/"* "$pkgdir/etc/"
+}
