@@ -19,3 +19,9 @@ images:
 # will be redone later
 slideshow: "/usr/share/calamares/branding/default/show.qml"
 slideshowAPI: 2
+
+style:
+  SidebarBackground: "#224223"
+  SidebarText: "FFFFFF"
+  SideBarBackgroundCurrent: "172E18"
+  SidebarTextCurrent: "FFFFFF"
